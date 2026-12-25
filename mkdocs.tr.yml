@@ -1,0 +1,82 @@
+INHERIT: mkdocs.base.yml
+
+site_name: Data Pulse
+site_description: Data Pulse kullanım kılavuzu
+docs_dir: docs/tr
+site_dir: site/tr
+
+theme:
+  language: tr
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Koyu temaya geç
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Açık temaya geç
+
+nav:
+  - Ana sayfa: index.md
+  - Data Pulse'ı tanıyın:
+      - Başlarken:
+          - getting-started/index.md
+          - Data Pulse'a giriş: getting-started/introduction.md
+          - Temel kavramlar: getting-started/key-concepts.md
+          - Giriş yapma ve ekranı tanıma: getting-started/signing-in.md
+          - İlk kalite kontrolünüz: getting-started/first-quality-check.md
+  - Data Pulse ile çalışma:
+      - Veri kaynakları ve süitler:
+          - guides/index.md
+          - Veri kaynağı bağlama: guides/connect-data-source.md
+          - Süit oluşturma: guides/create-suite.md
+          - Süite kural ekleme: guides/add-rules.md
+          - Yalnızca bazı satırları kontrol etme (koşullu kurallar): guides/conditional-rules.md
+      - İşler ve çalıştırmalar:
+          - guides/jobs/index.md
+          - İş oluşturma ve süit atama: guides/jobs/create-job.md
+          - İşi zamanlama: guides/jobs/schedule-job.md
+          - İşi hemen çalıştırma: guides/jobs/run-job.md
+          - Çalıştırma sonuçlarını inceleme: guides/jobs/review-results.md
+      - Bildirimler:
+          - guides/notifications/index.md
+          - Bildirim kuralları oluşturma: guides/notifications/notification-rules.md
+          - Bildirim şablonlarını yönetme: guides/notifications/notification-templates.md
+          - Bildirim akışınız: guides/notifications/notification-feed.md
+      - İzleme ve raporlama:
+          - guides/monitoring/index.md
+          - Dashboard'u okuma: guides/monitoring/dashboard.md
+          - Raporları kullanma: guides/monitoring/reports.md
+          - Denetim günlüklerini inceleme: guides/monitoring/audit-logs.md
+  - Yönetim:
+      - Yönetim:
+          - administration/index.md
+          - Alanlar ve kullanıcılar: administration/domains-and-users.md
+          - Genel ayarlar: administration/settings.md
+          - Sistem zamanlanmış görevleri: administration/system-scheduled-tasks.md
+  - Başvuru:
+      - Kural kataloğu:
+          - reference/rules/index.md
+          - Bütünlük: reference/rules/completeness.md
+          - Doğruluk: reference/rules/accuracy.md
+          - Tutarlılık: reference/rules/consistency.md
+          - Geçerlilik: reference/rules/validity.md
+          - Benzersizlik: reference/rules/uniqueness.md
+      - Başvuru tabloları:
+          - reference/index.md
+          - Ortak kural ayarları: reference/rule-settings.md
+          - Bağlayıcı türleri ve alanları: reference/connectors.md
+          - Çalıştırma ve sonuç durumları: reference/statuses.md
+          - Zamanlama seçenekleri: reference/schedule-options.md
+          - Şablon yer tutucuları: reference/placeholders.md
+          - Roller ve yetkiler: reference/roles.md
+  - Yardım:
+      - Sorun giderme: help/troubleshooting.md
+      - Sözlük: help/glossary.md

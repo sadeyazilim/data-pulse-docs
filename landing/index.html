@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Data Pulse</title>
+  <link rel="icon" href="en/assets/images/favicon.png">
+  <script>
+    (function () {
+      var lang = (navigator.language || "en").toLowerCase();
+      location.replace(lang.indexOf("tr") === 0 ? "tr/" : "en/");
+    })();
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url=en/"></noscript>
+  <style>
+    body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.5rem; background: #ffffff; font-family: system-ui, sans-serif; }
+    img { width: min(320px, 80vw); height: auto; }
+    a { color: #0e7490; }
+  </style>
+</head>
+<body>
+  <img src="en/assets/images/wordmark-on-light.webp" alt="Data Pulse">
+  <p><a href="en/">English</a> · <a href="tr/">Türkçe</a></p>
+</body>
+</html>

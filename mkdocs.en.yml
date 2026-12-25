@@ -1,0 +1,67 @@
+INHERIT: mkdocs.base.yml
+
+site_name: Data Pulse
+site_description: Data Pulse user guide
+docs_dir: docs/en
+site_dir: site/en
+
+theme:
+  language: en
+
+nav:
+  - Home: index.md
+  - Get to know Data Pulse:
+      - Getting started:
+          - getting-started/index.md
+          - Introduction to Data Pulse: getting-started/introduction.md
+          - Key concepts: getting-started/key-concepts.md
+          - Signing in and finding your way: getting-started/signing-in.md
+          - Your first quality check: getting-started/first-quality-check.md
+  - Working with Data Pulse:
+      - Data sources and suites:
+          - guides/index.md
+          - Connect a data source: guides/connect-data-source.md
+          - Create a suite: guides/create-suite.md
+          - Add rules to a suite: guides/add-rules.md
+          - Check only some rows (conditional rules): guides/conditional-rules.md
+      - Jobs and runs:
+          - guides/jobs/index.md
+          - Create a job and assign suites: guides/jobs/create-job.md
+          - Schedule a job: guides/jobs/schedule-job.md
+          - Run a job now: guides/jobs/run-job.md
+          - Review run results: guides/jobs/review-results.md
+      - Notifications:
+          - guides/notifications/index.md
+          - Set up notification rules: guides/notifications/notification-rules.md
+          - Manage notification templates: guides/notifications/notification-templates.md
+          - Your notification feed: guides/notifications/notification-feed.md
+      - Monitoring and reporting:
+          - guides/monitoring/index.md
+          - Read the dashboard: guides/monitoring/dashboard.md
+          - Use the reports: guides/monitoring/reports.md
+          - Review audit logs: guides/monitoring/audit-logs.md
+  - Administration:
+      - Administration:
+          - administration/index.md
+          - Domains and users: administration/domains-and-users.md
+          - General settings: administration/settings.md
+          - System scheduled tasks: administration/system-scheduled-tasks.md
+  - Reference:
+      - Rule catalogue:
+          - reference/rules/index.md
+          - Completeness: reference/rules/completeness.md
+          - Accuracy: reference/rules/accuracy.md
+          - Consistency: reference/rules/consistency.md
+          - Validity: reference/rules/validity.md
+          - Uniqueness: reference/rules/uniqueness.md
+      - Reference tables:
+          - reference/index.md
+          - Common rule settings: reference/rule-settings.md
+          - Connector types and fields: reference/connectors.md
+          - Run and result statuses: reference/statuses.md
+          - Schedule options: reference/schedule-options.md
+          - Template placeholders: reference/placeholders.md
+          - Roles and permissions: reference/roles.md
+  - Help:
+      - Troubleshooting: help/troubleshooting.md
+      - Glossary: help/glossary.md
